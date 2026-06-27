@@ -1,0 +1,34 @@
+@TaskFlow.Api_HostAddress = http://localhost:5126
+
+GET {{TaskFlow.Api_HostAddress}}/api/todos
+
+###
+
+GET {{TaskFlow.Api_HostAddress}}/api/todos/1
+
+###
+
+POST {{TaskFlow.Api_HostAddress}}/api/todos
+Content-Type: application/json
+
+{
+  "title": "Review customer support request",
+  "description": "Check the reported login issue and update the customer with the resolution status",
+  "dueDate": "2026-06-30"
+}
+
+###
+
+PUT {{TaskFlow.Api_HostAddress}}/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Review customer support request",
+  "description": "Login issue was checked and the customer was informed about the resolution",
+  "isCompleted": true,
+  "dueDate": "2026-06-30"
+}
+
+###
+
+DELETE {{TaskFlow.Api_HostAddress}}/api/todos/1
